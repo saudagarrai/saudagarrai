@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m looking to collaborate on open‑source projects that solve real‑world problems<br>I’m looking for help with writing clean, scalable backend architecture.
+ I’m currently working on building responsive web interfaces using React, HTML, and CSS.<br>I’m looking to collaborate on front-end projects that focus on clean UI and smooth user experience.<br>I’m looking for help with advanced React patterns and performance optimization.<br> I’m currently learning modern tooling like TypeScript and Next.js to improve my frontend workflow.
 
 
 ## 🌐 Socials:
